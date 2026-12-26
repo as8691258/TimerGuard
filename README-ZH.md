@@ -1,5 +1,7 @@
 # TimeGuard 时间守卫 · 使用手册（Windows 安装版）
 
+**语言 / Language**：**简体中文**（本页）｜ [English](README.md)
+
 > **这份手册写给谁看**：任何一台装了 TimeGuard 的电脑的使用者和管理者（老师、家长）。
 > 不需要任何电脑专业知识，只要会"双击、打字、点按钮"就能照着操作。
 >
@@ -393,4 +395,4 @@ TimeGuard 采用"**先试用后购买**"方式：
 
 ---
 
-*文档版本：v1.0.3 ｜ 界面环境：Windows 10 ｜ 技术细节详见 README.md*
+*文档版本：v1.0.3 ｜ 界面环境：Windows 10 ｜ English page：[README.md](README.md)*
